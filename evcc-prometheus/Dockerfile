@@ -1,4 +1,4 @@
-FROM ghcr.io/cz-lucas/evcc-prometheus:1.2.1
+FROM ghcr.io/cz-lucas/evcc-prometheus:1.3.0
 
 USER root
 RUN apk add --no-cache curl jq
